@@ -260,9 +260,7 @@ section {
 
 /* buttons */
 button {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  display: block;
   background-color: white;
   border: 2px dashed #c82c97;
   margin: 15px auto;
