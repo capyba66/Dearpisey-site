@@ -197,7 +197,7 @@ li {
 #sidebar {
     background-color: #ffffff;
     color: #c82c97;
-    width: 500px;
+    width: 450px;
     height: fit-content;
     margin: 1em;
     border: 4px double #c82c97;
@@ -205,7 +205,7 @@ li {
 }
 
 .small-box {
-    max-width: 250px;
+    max-width: 400px;
     margin: 10px;
     padding: 5px;
     border: 4px double #ffc1e9;
@@ -260,15 +260,18 @@ section {
 
 /* buttons */
 button {
-    background-color: white;
-    border: 2px dashed #c82c97;
-    margin: 15px;
-    border-radius: 2em;
-    text-align: center;
-    font-size: 20px;
-    color: #c82c97;
-    width: 130px;
-    height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  border: 2px dashed #c82c97;
+  margin: 15px;
+  border-radius: 2em;
+  text-align: center;
+  font-size: 20px;
+  color: #c82c97;
+  width: 130px;
+  height: 30px;
 }
 
 button > a {
