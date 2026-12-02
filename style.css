@@ -357,11 +357,11 @@ details > summary {
 }
 
 .show {
-  display: block;
+  display: inline-block;
 }
 
 .active {
-  display: block;
+  display: inline-block;
 }
 
 .hidden {
